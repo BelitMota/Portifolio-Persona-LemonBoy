@@ -1,71 +1,59 @@
 <div align="center">
-  <img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-yellowgreen?style=for-the-badge&logo=lemon&logoColor=white" alt="Status Badge">
+
+![Alt Text](https://i.pinimg.com/originals/4a/53/8c/4a538c7eb58d4d833a08673776e8eb3f.gif)
+
 </div>
 
-<br>
 
 <div align="center">
   <h3>🍋 LemonBoy - Official Gallery </h3>
-  <i>"Um ambiente digital vibrante projetado para expor as obras de LemonBoy."</i>
+  <i>"Um ambiente digital projetado para expor as obras de LemonBoy."</i>
 </div>
 
-<hr>
+---
 
 ### ⭐️ Sobre o Projeto
-Este é o meu **Portfólio Pessoal**, desenvolvido para concentrar meus projetos, habilidades e trajetória no mundo do desenvolvimento. O design foi pensado para ser vibrante e moderno, utilizando uma paleta de cores inspirada na refrescância do limão (verde e amarelo).
+Este é o meu **Portfólio Pessoal**, desenvolvido para concentrar meus projetos, habilidades e trajetória no mundo do desenvolvimento web. O design foi pensado para ser vibrante e autêntico, trazendo criatividade e personalidade para a identidade visual do projeto, utilizando uma paleta de cores inspirada nos tons do limão (verde e amarelo). Além da apresentação visual, o projeto também explora boas práticas de organização, responsividade e performance no Front-end.
 
-### 💻 Por trás do código
+### 💡 Por trás do código
 Este portfólio foi desenvolvido por **Belit Mota** como um estudo de caso de Front-end focado em:
-- **UI/UX:** Traduzir a identidade visual "LemonBoy" da persona para uma interface web.
-- **Performance:** Carregamento otimizado para artes digitais de alta resolução.
-- **Modularização:** Uso de estruturas limpas em HTML e CSS para fácil expansão.
+- Criar uma experiência visual moderna e imersiva.
+- Desenvolver uma interface alinhada à identidade “LemonBoy”.
+- Aplicar conceitos de UI/UX no desenvolvimento web.
+- Estruturar um código limpo, organizado e escalável.
+- Otimizar o carregamento de imagens e elementos visuais.
 
-### 🛠️ Tecnologias Utilizadas
-Para manter o projeto leve e performático, utilizei:
-- ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) **HTML5** (Estrutura semântica)
-- ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) **CSS3** (Layout Flexbox e estilização Lemon)
-- ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=F7DF1E) **JavaScript** (Interatividade e Menu)
-
-<hr>
-
-### 🍋 Destaques Visuais
-* **Menu Fresh:** Navegação suave com efeitos de hover em tons pastéis de verde.
-* **Design Responsivo:** Adaptado para qualquer tela, do celular ao monitor ultra-wide.
-* **Organização Clean:** Código limpo e modularizado para fácil manutenção.
-
-<hr>
-
-### 📂 Como visualizar o projeto
-1. Clone este repositório:
-   ```bash
-   git clone [https://github.com/seu-usuario/seu-repositorio.git](https://github.com/seu-usuario/seu-repositorio.git)
-
-<hr>
+### 💻 Tecnologias Utilizadas
+<div align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+</div>
 
 ---
 
 ### ⚖️ Licença e Uso
 Este projeto foi criado como um **Estudo de Caso de Desenvolvimento Web**.
 - ✅ O código está disponível para consulta e aprendizado.
-- ❌ **Não autorizo a cópia integral do design** (identidade visual LemonBoy) ou do código para uso em outros portfólios comerciais.
+- ⚠️ **Não autorizo a cópia integral do design** (identidade visual LemonBoy) ou do código para uso em outros portfólios comerciais.
 
 ---
 
 ### 📩 Contato
-Se você quer falar sobre o desenvolvimento deste projeto ou sobre tecnologia:
+Gostou da execução técnica ou quer trocar uma ideia sobre desenvolvimento? Vamos conversar!
 
 <div align="left">
-  <a href="https://linkedin.com/in/seu-perfil-belit" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  <a href="https://www.linkedin.com/in/belit-mota/" target="_blank">
+    <img src="https://img.shields.io/badge/-LinkedIn-93B7BF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="mailto:seu-email@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  <a href="mailto:belitmota@gmail.com">
+    <img src="https://img.shields.io/badge/-Email-B64926?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
-  <a href="https://instagram.com/lemonboy_arte" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram_LemonBoy-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  <a href="https://www.instagram.com/lboy_art_/" target="_blank">
+    <img src="https://img.shields.io/badge/-Instagram_LemonBoy-788840?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
   </a>
 </div>
 
-<br />
+---
 
-<p align="center">Desenvolvido com 🍋 por <b>Belit Mota</b></p>
+<p align="center">✨ Desenvolvido por <b>Belit Mota</b> ✨</p>
